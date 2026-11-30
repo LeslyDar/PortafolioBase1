@@ -1,0 +1,5 @@
+{
+    "python.analysis.extraPaths": [
+        "./Códigos/Unidad 2/A2"
+    ]
+}
